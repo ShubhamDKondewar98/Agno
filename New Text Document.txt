@@ -1,0 +1,4 @@
+conda create -p agno-venv python==3.13
+conda activate "D:\Agentic AI\Agno\agno-venv"
+pip install -U agno
+pip install ipykernel
